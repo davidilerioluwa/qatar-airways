@@ -106,10 +106,11 @@ export default function FlightSearchWidget() {
       <div className="p-6 sm:p-8">
         <form onSubmit={handleSearch} className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-4">
           <div className="lg:col-span-1 space-y-1">
-            <label className="text-xs font-semibold text-slate-500 uppercase tracking-wider">From</label>
+            <label htmlFor="origin" className="text-xs font-semibold text-slate-500 uppercase tracking-wider">From</label>
             <div className="relative">
               <PlaneTakeoff className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-slate-400" />
               <select
+                id="origin"
                 required
                 className="w-full pl-11 pr-4 py-3.5 bg-white border border-slate-200 rounded-2xl focus:ring-4 focus:ring-brand-maroon/20 focus:border-brand-maroon hover:border-slate-300 appearance-none text-slate-700 font-semibold transition-all shadow-sm"
                 value={formData.origin}
@@ -122,10 +123,11 @@ export default function FlightSearchWidget() {
           </div>
 
           <div className="lg:col-span-1 space-y-1">
-            <label className="text-xs font-semibold text-slate-500 uppercase tracking-wider">To</label>
+            <label htmlFor="destination" className="text-xs font-semibold text-slate-500 uppercase tracking-wider">To</label>
             <div className="relative">
               <PlaneLanding className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-slate-400" />
               <select
+                id="destination"
                 required
                 className="w-full pl-11 pr-4 py-3.5 bg-white border border-slate-200 rounded-2xl focus:ring-4 focus:ring-brand-maroon/20 focus:border-brand-maroon hover:border-slate-300 appearance-none text-slate-700 font-semibold transition-all shadow-sm"
                 value={formData.destination}
@@ -141,10 +143,11 @@ export default function FlightSearchWidget() {
           </div>
 
           <div className="lg:col-span-1 space-y-1">
-            <label className="text-xs font-semibold text-slate-500 uppercase tracking-wider">Departure</label>
+            <label htmlFor="departureDate" className="text-xs font-semibold text-slate-500 uppercase tracking-wider">Departure</label>
             <div className="relative">
               <Calendar className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-slate-400" />
               <CustomDatePicker
+                id="departureDate"
                 selected={formData.departureDate}
                 onChange={(date) => setFormData({ ...formData, departureDate: date })}
                 minDate={new Date()}
@@ -154,10 +157,11 @@ export default function FlightSearchWidget() {
           </div>
 
           <div className={`lg:col-span-1 space-y-1 ${tripType === "one-way" ? "opacity-50 pointer-events-none" : ""}`}>
-            <label className="text-xs font-semibold text-slate-500 uppercase tracking-wider">Return</label>
+            <label htmlFor="returnDate" className="text-xs font-semibold text-slate-500 uppercase tracking-wider">Return</label>
             <div className="relative">
               <Calendar className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-slate-400" />
               <CustomDatePicker
+                id="returnDate"
                 selected={formData.returnDate}
                 onChange={(date) => setFormData({ ...formData, returnDate: date })}
                 minDate={formData.departureDate || new Date()}
@@ -168,10 +172,11 @@ export default function FlightSearchWidget() {
           </div>
 
           <div className="lg:col-span-1 space-y-1">
-            <label className="text-xs font-semibold text-slate-500 uppercase tracking-wider">Pax</label>
+            <label htmlFor="adults" className="text-xs font-semibold text-slate-500 uppercase tracking-wider">Pax</label>
             <div className="relative">
               <Users className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-slate-400" />
               <select
+                id="adults"
                 className="w-full pl-10 pr-2 py-3.5 bg-white border border-slate-200 rounded-2xl focus:ring-4 focus:ring-brand-maroon/20 focus:border-brand-maroon hover:border-slate-300 appearance-none text-slate-700 font-semibold text-sm transition-all shadow-sm"
                 value={formData.adults}
                 onChange={(e) => setFormData({ ...formData, adults: e.target.value })}
@@ -182,10 +187,11 @@ export default function FlightSearchWidget() {
           </div>
 
           <div className="lg:col-span-1 space-y-1">
-            <label className="text-xs font-semibold text-slate-500 uppercase tracking-wider">Class</label>
+            <label htmlFor="cabinClass" className="text-xs font-semibold text-slate-500 uppercase tracking-wider">Class</label>
             <div className="relative">
               <Briefcase className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-slate-400" />
               <select
+                id="cabinClass"
                 className="w-full pl-10 pr-2 py-3.5 bg-white border border-slate-200 rounded-2xl focus:ring-4 focus:ring-brand-maroon/20 focus:border-brand-maroon hover:border-slate-300 appearance-none text-slate-700 font-semibold text-sm transition-all shadow-sm"
                 value={formData.cabinClass}
                 onChange={(e) => setFormData({ ...formData, cabinClass: e.target.value })}

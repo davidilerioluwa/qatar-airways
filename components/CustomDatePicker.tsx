@@ -9,6 +9,7 @@ interface CustomDatePickerProps {
   minDate?: Date;
   placeholderText?: string;
   disabled?: boolean;
+  id?: string;
 }
 
 export default function CustomDatePicker({
@@ -17,6 +18,7 @@ export default function CustomDatePicker({
   minDate,
   placeholderText = "Select Date",
   disabled = false,
+  id,
 }: CustomDatePickerProps) {
   const [isOpen, setIsOpen] = useState(false);
   const [currentMonth, setCurrentMonth] = useState(selected || new Date());
@@ -77,6 +79,7 @@ export default function CustomDatePicker({
   return (
     <div className="relative w-full" ref={containerRef}>
       <button
+        id={id}
         type="button"
         disabled={disabled}
         onClick={() => !disabled && setIsOpen(!isOpen)}
