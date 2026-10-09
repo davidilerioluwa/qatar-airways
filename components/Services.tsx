@@ -1,5 +1,4 @@
 import { PlaneTakeoff, FileCheck2, Building2, Users2, ShieldCheck, PackageCheck, ArrowUpRight } from "lucide-react";
-import TrustBar from "./TrustBar";
 
 export default function Services() {
   const services = [
@@ -36,52 +35,45 @@ export default function Services() {
   ];
 
   return (
-    <section
-      className="pb-24 lg:pb-32 relative bg-slate-900 bg-cover bg-center bg-no-repeat bg-fixed"
-      style={{ backgroundImage: "url('/qatar1.jpg')" }}
-    >
-      <div className="absolute inset-0 bg-slate-900/50 z-0" />
-      
-      {/* Dynamic 50/50 split wrapper for TrustBar */}
-      <div className="relative w-full z-20">
-        <div className="absolute -top-[2px] left-0 w-full h-[calc(50%+2px)] bg-brand-maroon" />
-        <div className="relative container mx-auto px-4 sm:px-6 lg:px-8 py-8 lg:py-12">
-          <TrustBar />
-        </div>
+    <section className="pb-24 lg:pb-32 relative bg-brand-maroon">
+
+
+      <div className="w-full relative z-10 pt-12 lg:pt-24 pb-12 lg:pb-20 px-8 lg:px-12">
+        <h2 className="text-6xl md:text-8xl lg:text-[10rem] font-medium text-white tracking-tighter leading-none">
+          Services
+        </h2>
       </div>
 
-      <div className="container relative z-10 mx-auto px-4 sm:px-6 lg:px-8 mt-12 lg:mt-16">
-        <div className="max-w-3xl mx-auto mb-16 lg:mb-20 text-center">
-          <h2 className="text-3xl md:text-4xl font-semibold text-white tracking-tight mb-5">
-            Premium Travel Services
-          </h2>
-          <p className="text-white/80 text-lg font-light leading-relaxed">
-            Beyond just ticketing. We provide end-to-end travel solutions meticulously tailored for the Nigerian traveler.
-          </p>
-        </div>
-
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+      <div className="w-full bg-white/20 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-[1px] border-y border-white/20">
           {services.map((service, index) => (
             <div
               key={index}
-              className="bg-brand-maroon rounded-[2rem] p-8 lg:p-10 border border-brand-maroon/20 shadow-[0_4px_20px_-4px_rgba(92,6,50,0.1)] hover:shadow-[0_12px_40px_-4px_rgba(92,6,50,0.3)] hover:-translate-y-1 transition-all duration-500 group cursor-pointer"
+              className="relative bg-brand-maroon flex flex-col justify-between p-8 lg:p-12 group cursor-pointer"
             >
-              <div className="flex items-start justify-between mb-8">
-                <div>
-                  {service.icon}
+              <div className="absolute inset-0 bg-white/0 group-hover:bg-white/5 transition-colors duration-500 pointer-events-none z-0" />
+              
+              <div className="relative z-10">
+                <div className="flex items-start justify-between mb-12 lg:mb-20">
+                  <div className="p-3 bg-white/5 rounded-2xl border border-white/10 text-white">
+                    {service.icon}
+                  </div>
+                  <div className="flex items-center gap-4">
+                    <div className="text-white/30 font-mono text-lg lg:text-xl">0{index + 1}</div>
+                    <div className="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center opacity-0 -translate-y-2 translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 group-hover:translate-y-0 transition-all duration-500 ease-out group-hover:bg-white group-hover:text-brand-maroon text-white">
+                      <ArrowUpRight className="w-5 h-5" />
+                    </div>
+                  </div>
                 </div>
-                <div className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center opacity-0 -translate-x-2 translate-y-2 group-hover:opacity-100 group-hover:translate-x-0 group-hover:translate-y-0 transition-all duration-500 ease-out">
-                  <ArrowUpRight className="w-5 h-5 text-white" />
-                </div>
+                <h3 className="text-2xl lg:text-3xl font-bold text-white tracking-tight mb-4 transition-colors duration-500">
+                  {service.title}
+                </h3>
               </div>
-              <h3 className="text-xl font-semibold text-white mb-3 tracking-tight group-hover:text-white/90 transition-colors duration-500">{service.title}</h3>
-              <p className="text-white/70 font-light leading-relaxed">
+              <p className="relative z-10 text-white/60 text-lg font-light leading-relaxed max-w-md">
                 {service.description}
               </p>
             </div>
           ))}
         </div>
-      </div>
     </section>
   );
 }

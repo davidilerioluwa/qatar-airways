@@ -79,25 +79,23 @@ export default function FlightSearchWidget() {
   };
 
   return (
-    <div className="w-full max-w-7xl mx-auto bg-white/90 backdrop-blur-2xl rounded-[2rem] shadow-2xl shadow-slate-900/20 border border-white/50 ring-1 ring-slate-100">
-      <div className="p-2 sm:p-3 bg-slate-50/50 backdrop-blur-md border-b border-slate-200/50 flex gap-2 overflow-x-auto rounded-t-[2rem]">
+    <div className="w-full max-w-7xl mx-auto bg-white/90 backdrop-blur-xl rounded-[2rem] shadow-2xl shadow-slate-900/20 border border-white/40 ring-1 ring-white/50">
+      <div className="p-2 sm:p-3 border-b border-slate-200/50 flex gap-2 overflow-x-auto rounded-t-[2rem]">
         <button
           onClick={() => setTripType("round-trip")}
-          className={`px-8 py-3 rounded-2xl text-sm font-semibold transition-all duration-300 whitespace-nowrap ${
-            tripType === "round-trip"
+          className={`px-8 py-3 rounded-2xl text-sm font-semibold transition-all duration-300 whitespace-nowrap ${tripType === "round-trip"
               ? "bg-white text-brand-maroon shadow-md ring-1 ring-slate-200/50 transform scale-[1.02]"
-              : "text-slate-500 hover:text-slate-800 hover:bg-slate-200/50"
-          }`}
+              : "text-slate-700 hover:text-slate-800 hover:bg-slate-200/50"
+            }`}
         >
           Round Trip
         </button>
         <button
           onClick={() => setTripType("one-way")}
-          className={`px-8 py-3 rounded-2xl text-sm font-semibold transition-all duration-300 whitespace-nowrap ${
-            tripType === "one-way"
+          className={`px-8 py-3 rounded-2xl text-sm font-semibold transition-all duration-300 whitespace-nowrap ${tripType === "one-way"
               ? "bg-white text-brand-maroon shadow-md ring-1 ring-slate-200/50 transform scale-[1.02]"
-              : "text-slate-500 hover:text-slate-800 hover:bg-slate-200/50"
-          }`}
+              : "text-slate-700 hover:text-slate-800 hover:bg-slate-200/50"
+            }`}
         >
           One Way
         </button>
@@ -106,7 +104,7 @@ export default function FlightSearchWidget() {
       <div className="p-6 sm:p-8">
         <form onSubmit={handleSearch} className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-4">
           <div className="lg:col-span-1 space-y-1">
-            <label htmlFor="origin" className="text-xs font-semibold text-slate-500 uppercase tracking-wider">From</label>
+            <label htmlFor="origin" className="text-xs font-semibold text-slate-700 uppercase tracking-wider">From</label>
             <div className="relative">
               <PlaneTakeoff className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-slate-400" />
               <select
@@ -123,7 +121,7 @@ export default function FlightSearchWidget() {
           </div>
 
           <div className="lg:col-span-1 space-y-1">
-            <label htmlFor="destination" className="text-xs font-semibold text-slate-500 uppercase tracking-wider">To</label>
+            <label htmlFor="destination" className="text-xs font-semibold text-slate-700 uppercase tracking-wider">To</label>
             <div className="relative">
               <PlaneLanding className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-slate-400" />
               <select
@@ -143,7 +141,7 @@ export default function FlightSearchWidget() {
           </div>
 
           <div className="lg:col-span-1 space-y-1">
-            <label htmlFor="departureDate" className="text-xs font-semibold text-slate-500 uppercase tracking-wider">Departure</label>
+            <label htmlFor="departureDate" className="text-xs font-semibold text-slate-700 uppercase tracking-wider">Departure</label>
             <div className="relative">
               <Calendar className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-slate-400" />
               <CustomDatePicker
@@ -157,7 +155,7 @@ export default function FlightSearchWidget() {
           </div>
 
           <div className={`lg:col-span-1 space-y-1 ${tripType === "one-way" ? "opacity-50 pointer-events-none" : ""}`}>
-            <label htmlFor="returnDate" className="text-xs font-semibold text-slate-500 uppercase tracking-wider">Return</label>
+            <label htmlFor="returnDate" className="text-xs font-semibold text-slate-700 uppercase tracking-wider">Return</label>
             <div className="relative">
               <Calendar className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-slate-400" />
               <CustomDatePicker
@@ -172,7 +170,7 @@ export default function FlightSearchWidget() {
           </div>
 
           <div className="lg:col-span-1 space-y-1">
-            <label htmlFor="adults" className="text-xs font-semibold text-slate-500 uppercase tracking-wider">Pax</label>
+            <label htmlFor="adults" className="text-xs font-semibold text-slate-700 uppercase tracking-wider">Pax</label>
             <div className="relative">
               <Users className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-slate-400" />
               <select
@@ -181,13 +179,13 @@ export default function FlightSearchWidget() {
                 value={formData.adults}
                 onChange={(e) => setFormData({ ...formData, adults: e.target.value })}
               >
-                {[1,2,3,4,5,6].map(num => <option key={num} value={num}>{num}</option>)}
+                {[1, 2, 3, 4, 5, 6].map(num => <option key={num} value={num}>{num}</option>)}
               </select>
             </div>
           </div>
 
           <div className="lg:col-span-1 space-y-1">
-            <label htmlFor="cabinClass" className="text-xs font-semibold text-slate-500 uppercase tracking-wider">Class</label>
+            <label htmlFor="cabinClass" className="text-xs font-semibold text-slate-700 uppercase tracking-wider">Class</label>
             <div className="relative">
               <Briefcase className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-slate-400" />
               <select
@@ -235,7 +233,7 @@ export default function FlightSearchWidget() {
 
           {results && results.length === 0 && (
             <div className="text-center py-12 bg-slate-50 rounded-2xl border border-slate-200">
-              <p className="text-slate-500 font-medium">No flights found for this route and date combination.</p>
+              <p className="text-slate-700 font-medium">No flights found for this route and date combination.</p>
             </div>
           )}
 
@@ -252,15 +250,15 @@ export default function FlightSearchWidget() {
                             <span className={`inline-block px-2.5 py-1 text-xs font-bold rounded-md ${offer.isQatarAirways ? "bg-[#5C0632]/10 text-[#5C0632]" : "bg-slate-100 text-slate-600"}`}>
                               {offer.airlineIata}
                             </span>
-                            <div className="text-xs font-medium text-slate-500 mt-1 truncate">{offer.airlineName}</div>
+                            <div className="text-xs font-medium text-slate-700 mt-1 truncate">{offer.airlineName}</div>
                           </div>
-                          
+
                           <div className="flex-1 flex items-center justify-between gap-4">
                             <div className="text-center sm:text-left">
                               <div className="text-xl font-bold text-slate-900">
                                 {new Date(slice.departureTime).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })}
                               </div>
-                              <div className="text-sm font-medium text-slate-500">{slice.departureAirport}</div>
+                              <div className="text-sm font-medium text-slate-700">{slice.departureAirport}</div>
                             </div>
 
                             <div className="flex-1 flex flex-col items-center justify-center px-4">
@@ -278,7 +276,7 @@ export default function FlightSearchWidget() {
                               <div className="text-xl font-bold text-slate-900">
                                 {new Date(slice.arrivalTime).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })}
                               </div>
-                              <div className="text-sm font-medium text-slate-500">{slice.arrivalAirport}</div>
+                              <div className="text-sm font-medium text-slate-700">{slice.arrivalAirport}</div>
                             </div>
                           </div>
                         </div>
@@ -287,7 +285,7 @@ export default function FlightSearchWidget() {
 
                     <div className="lg:w-48 lg:border-l lg:border-slate-100 lg:pl-6 flex flex-col justify-center gap-3">
                       <div>
-                        <div className="text-xs font-medium text-slate-500 uppercase tracking-wider mb-1">Total Fare</div>
+                        <div className="text-xs font-medium text-slate-700 uppercase tracking-wider mb-1">Total Fare</div>
                         <div className="text-2xl font-black text-brand-maroon">{formatMoneyNgn(offer.amountNgn)}</div>
                         <div className="text-sm font-medium text-slate-400">{formatMoney(offer.totalAmount, offer.currency)}</div>
                       </div>
