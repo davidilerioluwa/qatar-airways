@@ -22,8 +22,8 @@ export default function Navbar() {
     <div className="fixed top-0 left-0 w-full z-50 flex justify-center pointer-events-none">
       <header
         className={`pointer-events-auto transition-all duration-[800ms] ease-in-out ${isScrolled
-          ? "w-full max-w-full mt-0 rounded-none bg-white/30 backdrop-blur-sm backdrop-saturate-150 border-b border-white/20"
-          : "w-[calc(100%-2rem)] max-w-7xl mt-4 rounded-2xl bg-white/30 backdrop-blur-sm  backdrop-saturate-150 border border-white/40"
+          ? "w-full max-w-full mt-0 rounded-none bg-white/50 backdrop-blur-sm backdrop-saturate-150 border-b border-white/20"
+          : "w-[calc(100%-2rem)] max-w-7xl mt-4 rounded-2xl bg-white/70 backdrop-blur-sm  backdrop-saturate-150 border border-white/40"
           }`}
       >
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
