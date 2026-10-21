@@ -70,11 +70,25 @@ export default function FlightSearchWidget() {
     }).format(amount);
   };
 
-  const parseDuration = (isoDuration: string) => {
-    const match = isoDuration.match(/PT(?:(\d+)H)?(?:(\d+)M)?/);
-    if (!match) return isoDuration;
-    const h = match[1] || '0';
-    const m = match[2] || '0';
+  const parseDuration = (val: any) => {
+    if (!val) return "Direct";
+    if (typeof val === "number") {
+      const h = Math.floor(val / 60);
+      const m = val % 60;
+      return `${h}h ${m}m`;
+    }
+    const str = String(val);
+    if (/^\d+$/.test(str)) {
+      const num = parseInt(str, 10);
+      const h = Math.floor(num / 60);
+      const m = num % 60;
+      return `${h}h ${m}m`;
+    }
+    if (str.includes("h")) return str;
+    const match = str.match(/PT(?:(\d+)H)?(?:(\d+)M)?/);
+    if (!match) return str;
+    const h = match[1] || "0";
+    const m = match[2] || "0";
     return `${h}h ${m}m`;
   };
 
@@ -289,10 +303,22 @@ export default function FlightSearchWidget() {
                         <div className="text-2xl font-black text-brand-maroon">{formatMoneyNgn(offer.amountNgn)}</div>
                         <div className="text-sm font-medium text-slate-400">{formatMoney(offer.totalAmount, offer.currency)}</div>
                       </div>
-                      <button className="w-full bg-slate-900 hover:bg-slate-800 text-white py-2.5 px-4 rounded-xl font-medium text-sm transition-colors flex justify-center items-center gap-1 group-hover:bg-brand-maroon group-hover:shadow-md">
-                        Select Flight
-                        <ArrowRight className="h-4 w-4" />
-                      </button>
+                      {offer.bookingUrl ? (
+                        <a
+                          href={offer.bookingUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="w-full bg-slate-900 hover:bg-brand-maroon text-white py-2.5 px-4 rounded-xl font-medium text-sm transition-colors flex justify-center items-center gap-1.5 shadow-sm group-hover:bg-brand-maroon"
+                        >
+                          <span>Book Flight</span>
+                          <ArrowRight className="h-4 w-4" />
+                        </a>
+                      ) : (
+                        <button className="w-full bg-slate-900 hover:bg-slate-800 text-white py-2.5 px-4 rounded-xl font-medium text-sm transition-colors flex justify-center items-center gap-1 group-hover:bg-brand-maroon group-hover:shadow-md">
+                          <span>Select Flight</span>
+                          <ArrowRight className="h-4 w-4" />
+                        </button>
+                      )}
                     </div>
                   </div>
                 </div>
