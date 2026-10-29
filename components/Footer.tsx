@@ -34,7 +34,7 @@ export default function Footer() {
                 <li className="flex items-start gap-4">
                   <Mail className="h-6 w-6 text-white/60 shrink-0 mt-1" />
                   <a href="mailto:support@qatarairwaystravels.com.ng" className="hover:text-white transition-colors">
-                    support@qatarairwaystravels.com.ng
+                    ticketing@qatarairwaystravels.com.ng
                   </a>
                 </li>
                 <li className="flex items-start gap-4">
@@ -74,23 +74,23 @@ export default function Footer() {
           <div className="relative bg-brand-maroon p-8 lg:p-12 flex flex-col justify-between order-first lg:order-3">
             <h4 className="text-white font-bold mb-8 text-2xl tracking-tight">Send a Message</h4>
             <form className="space-y-6 w-full">
-              <input 
-                type="text" 
-                placeholder="Your Name" 
+              <input
+                type="text"
+                placeholder="Your Name"
                 className="w-full bg-white/5 border border-white/10 rounded-xl px-5 py-4 text-white placeholder:text-white/40 focus:outline-none focus:border-white/30 focus:bg-white/10 transition-colors"
               />
-              <input 
-                type="email" 
-                placeholder="Your Email" 
+              <input
+                type="email"
+                placeholder="Your Email"
                 className="w-full bg-white/5 border border-white/10 rounded-xl px-5 py-4 text-white placeholder:text-white/40 focus:outline-none focus:border-white/30 focus:bg-white/10 transition-colors"
               />
-              <textarea 
-                placeholder="How can we help you?" 
+              <textarea
+                placeholder="How can we help you?"
                 rows={3}
                 className="w-full bg-white/5 border border-white/10 rounded-xl px-5 py-4 text-white placeholder:text-white/40 focus:outline-none focus:border-white/30 focus:bg-white/10 transition-colors resize-none"
               />
-              <button 
-                type="button" 
+              <button
+                type="button"
                 className="w-full bg-white text-brand-maroon font-bold py-4 rounded-xl text-lg hover:bg-slate-100 transition-colors flex items-center justify-center gap-2"
               >
                 Send Message
