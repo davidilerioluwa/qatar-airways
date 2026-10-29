@@ -3,10 +3,10 @@ import { Plane, Mail, Phone, MapPin } from "lucide-react";
 
 export default function Footer() {
   return (
-    <footer className="bg-brand-maroon relative overflow-hidden text-white/80 border-t border-white/20 pt-12 lg:pt-24">
+    <footer id="contact" className="bg-brand-maroon relative overflow-hidden text-white/80 border-t border-white/20 pt-12 lg:pt-24">
       <div className="w-full relative z-10 px-8 lg:px-12 mb-12 lg:mb-16">
         <h2 className="text-4xl md:text-6xl lg:text-7xl font-medium text-white tracking-tighter leading-none">
-          QatarTravels
+          QatarAirwaysTravels
         </h2>
       </div>
 
@@ -22,7 +22,7 @@ export default function Footer() {
               </p>
             </div>
             <div className="mt-12 text-sm font-medium text-white/50">
-              <span className="text-white/70">QatarTravels</span>.com.ng
+              <span className="text-white/70">QatarAirwaysTravels</span>.com.ng
             </div>
           </div>
 
@@ -33,15 +33,38 @@ export default function Footer() {
               <ul className="space-y-6 text-lg font-light text-white/70">
                 <li className="flex items-start gap-4">
                   <Mail className="h-6 w-6 text-white/60 shrink-0 mt-1" />
-                  <span>support@qatartravels.com.ng</span>
+                  <a href="mailto:support@qatarairwaystravels.com.ng" className="hover:text-white transition-colors">
+                    support@qatarairwaystravels.com.ng
+                  </a>
                 </li>
                 <li className="flex items-start gap-4">
                   <Phone className="h-6 w-6 text-[#25D366] shrink-0 mt-1" />
-                  <span>+234 (0) 800 000 0000<br/><span className="text-sm text-white/50 block mt-1">Available on WhatsApp</span></span>
+                  <div>
+                    <div className="flex flex-col space-y-1">
+                      <a href="tel:+2349134280508" className="hover:text-white transition-colors">
+                        +234 913 428 0508
+                      </a>
+                      <a href="tel:+2349138975362" className="hover:text-white transition-colors">
+                        +234 913 897 5362
+                      </a>
+                    </div>
+                    <a
+                      href="https://wa.me/2349134280508?text=Hello%20QatarAirwaysTravels,%20I%20would%20like%20to%20make%20an%20inquiry."
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-sm text-white/50 hover:text-white transition-colors block mt-1"
+                    >
+                      Available on WhatsApp &amp; Calls
+                    </a>
+                  </div>
                 </li>
                 <li className="flex items-start gap-4">
                   <MapPin className="h-6 w-6 text-white/60 shrink-0 mt-1" />
-                  <span>12 Business District,<br/>Victoria Island, Lagos,<br/>Nigeria.</span>
+                  <span>
+                    180 International Airport Road,<br />
+                    Ikeja, Lagos,<br />
+                    Nigeria.
+                  </span>
                 </li>
               </ul>
             </div>
@@ -82,13 +105,13 @@ export default function Footer() {
             Important Legal Disclaimer
           </h5>
           <p className="text-base font-light text-white/60 leading-relaxed max-w-6xl">
-            QatarTravels.com.ng is an independent Nigerian travel agency and ticketing consultancy. We are not Qatar Airways, nor are we directly affiliated with, sponsored by, or endorsed by Qatar Airways Group Q.C.S.C. All airline trademarks, logos, and brand names are the property of their respective owners. We operate as an independent travel management company providing booking, visa, and protocol services to our clients.
+            QatarAirwaysTravels.com.ng is an independent Nigerian travel agency and ticketing consultancy. We are not Qatar Airways, nor are we directly affiliated with, sponsored by, or endorsed by Qatar Airways Group Q.C.S.C. All airline trademarks, logos, and brand names are the property of their respective owners. We operate as an independent travel management company providing booking, visa, and protocol services to our clients.
           </p>
         </div>
 
         {/* Bottom Row: Copyright */}
         <div className="relative bg-brand-maroon p-8 lg:p-12 flex flex-col md:flex-row items-center justify-between gap-6 text-sm font-medium text-white/50">
-          <p>&copy; {new Date().getFullYear()} QatarTravels Nigeria. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} QatarAirwaysTravels Nigeria. All rights reserved.</p>
           <div className="flex flex-wrap justify-center gap-6 md:gap-10">
             <Link href="#" className="hover:text-white transition-colors">Privacy Policy</Link>
             <Link href="#" className="hover:text-white transition-colors">Terms of Service</Link>

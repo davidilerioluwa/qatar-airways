@@ -34,7 +34,7 @@ export default function Navbar() {
                   <Plane className="h-5 w-5" />
                 </div>
                 <span className="text-xl font-bold tracking-tight text-brand-maroon ml-1">
-                  QatarTravels
+                  QatarAirwaysTravels
                 </span>
               </Link>
             </div>
@@ -48,7 +48,7 @@ export default function Navbar() {
 
             <div className="flex items-center gap-2 sm:gap-4">
               <a 
-                href="https://wa.me/2348000000000?text=Hello%20QatarTravels,%20I%20would%20like%20to%20inquire%20about%20a%20flight%20booking."
+                href="https://wa.me/2349134280508?text=Hello%20QatarAirwaysTravels,%20I%20would%20like%20to%20inquire%20about%20a%20flight%20booking."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-1.5 bg-brand-maroon hover:bg-[#4A0428] text-white px-3 sm:px-4 py-2 rounded-full font-medium transition-colors shadow-sm" 

@@ -83,8 +83,8 @@ function RoutesContent() {
   ];
 
   const getWhatsAppBookingUrl = (route: RouteItem) => {
-    const text = `Hello QatarTravels! I want to book a flight from ${route.from} to ${route.to} (${route.formattedPrice}). Please check available dates for me.`;
-    return `https://wa.me/2348000000000?text=${encodeURIComponent(text)}`;
+    const text = `Hello QatarAirwaysTravels! I want to book a flight from ${route.from} to ${route.to} (${route.formattedPrice}). Please check available dates for me.`;
+    return `https://wa.me/2349134280508?text=${encodeURIComponent(text)}`;
   };
 
   return (
@@ -410,7 +410,7 @@ export default function AllRoutesPage() {
       fallback={
         <div className="min-h-screen bg-[#F8F9FA] flex flex-col items-center justify-center gap-4">
           <Loader2 className="h-10 w-10 animate-spin text-brand-maroon" />
-          <p className="text-slate-600 font-medium text-sm">Loading QatarTravels routes...</p>
+          <p className="text-slate-600 font-medium text-sm">Loading QatarAirwaysTravels routes...</p>
         </div>
       }
     >

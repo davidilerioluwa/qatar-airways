@@ -5,7 +5,7 @@ import "./globals.css";
 const manrope = Manrope({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "QatarTravels | Seamless Flights to Qatar & Beyond",
+  title: "QatarAirwaysTravels | Seamless Flights to Qatar & Beyond",
   description: "Book verified routes directly from Lagos and Abuja. Flexible Naira & card payments, fast e-ticketing, and dedicated visa support.",
 };
 

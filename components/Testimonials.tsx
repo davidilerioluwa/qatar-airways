@@ -12,7 +12,7 @@ export default function Testimonials() {
     {
       name: "Chika Nwosu",
       role: "Vacationer",
-      text: "I was worried about the transit visa for my 18-hour layover in Doha en route to London. The team at QatarTravels sorted everything on WhatsApp. Got my hotel voucher and Hayya entry permit sorted smoothly.",
+      text: "I was worried about the transit visa for my 18-hour layover in Doha en route to London. The team at QatarAirwaysTravels sorted everything on WhatsApp. Got my hotel voucher and Hayya entry permit sorted smoothly.",
       initials: "CN",
       color: "bg-emerald-100 text-emerald-700"
     },
