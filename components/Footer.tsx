@@ -33,7 +33,7 @@ export default function Footer() {
               <ul className="space-y-6 text-lg font-light text-white/70">
                 <li className="flex items-start gap-4">
                   <Mail className="h-6 w-6 text-white/60 shrink-0 mt-1" />
-                  <a href="mailto:support@qatarairwaystravels.com.ng" className="hover:text-white transition-colors">
+                  <a href="mailto:ticketing@qatarairwaystravels.com.ng" className="hover:text-white transition-colors">
                     ticketing@qatarairwaystravels.com.ng
                   </a>
                 </li>
