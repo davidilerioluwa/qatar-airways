@@ -47,6 +47,9 @@ export default function Footer() {
                       <a href="tel:+2349138975362" className="hover:text-white transition-colors">
                         +234 913 897 5362
                       </a>
+                      <a href="tel:+2348090937569" className="hover:text-white transition-colors">
+                        +234 809 093 7569
+                      </a>
                     </div>
                     <a
                       href="https://wa.me/2349134280508?text=Hello%20QatarAirwaysTravels,%20I%20would%20like%20to%20make%20an%20inquiry."
@@ -61,9 +64,9 @@ export default function Footer() {
                 <li className="flex items-start gap-4">
                   <MapPin className="h-6 w-6 text-white/60 shrink-0 mt-1" />
                   <span>
-                    180 International Airport Road,<br />
-                    Ikeja, Lagos,<br />
-                    Nigeria.
+                    60/64 Allen Avenue,<br />
+                    by Adeboye Solanke Avenue,<br />
+                    First Bank Bus Stop, Ikeja, Lagos.
                   </span>
                 </li>
               </ul>
